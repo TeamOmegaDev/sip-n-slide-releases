@@ -15,7 +15,7 @@ Get the latest version from the **Releases** section on the right side of this p
 Or click here:
 
 **Latest Release:**  
-https://github.com/Darx699/sip-n-slide-releases/releases/latest
+https://github.com/TeamOmegaDev/sip-n-slide-releases/releases/latest
 
 ---
 
